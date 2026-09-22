@@ -1,143 +1,102 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> Artixcore - Ismam Tabriz</h1>
-<h3 align="center">Software Development - Blockchain - Artificial Intelligence - Web3 - Math</h3>
+# Artixcore
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=Artixcore">
-    <img src="https://komarev.com/ghpvc/?username=Artixcore&label=Profile%20views&color=00FFFF&style=flat-square" alt="Artixcore's profile views" />
-  </a>
-</p>
+**Software engineering, AI, systems, and applied research.**
 
-## 📌 About Me
-- Learning - Building
+Artixcore is the engineering workspace of **Ismam Tabriz**, focused on building production software, intelligent systems, developer infrastructure, and experimental technology.
 
+## About
 
-## 🧠 My Focus Areas
-- Artificial Intelligence
-- Rust
-- Golang
-- Java
-- Python
-- Node.js
+I build software across the stack, with a focus on systems that are practical, scalable, and useful in the real world.
 
+Current interests include:
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/Artixcore">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Artixcore&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="Artixcore's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=Artixcore&theme=dark&hide_border=true&cache_seconds=86400" alt="Artixcore's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Artixcore&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Artixcore - Ismam Tabriz's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Artixcore&theme=dark&radius=10" alt="Artixcore's Activity Graph" />
-</p>
-<p align="center">
-  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
-</p>
+- Artificial Intelligence and agentic systems
+- Software architecture and developer tools
+- Backend and distributed systems
+- Web and application development
+- Cloud infrastructure and DevOps
+- Cybersecurity
+- Blockchain and Web3
+- Applied mathematics and computational research
 
+**Principle:** learn, build, test, improve.
 
-## 🛠️ Languages & Tools
+## Selected Work
 
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-ar21.svg" alt="Rust" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" width="40" />
+| Project | Description |
+| --- | --- |
+| **Sentinel** | AI-assisted agentic DevOps automation and infrastructure management |
+| **Artixcode** | Prompt-driven workflow automation and developer tooling |
+| **ArtScan** | Software and security-oriented experimentation |
+| **ART Engine** | AI image generation and creative tooling |
+| **Dealzyro** | Business management platform combining CRM, ERP, CMS, POS, and commerce capabilities |
+| **TradeasyPOS** | Point-of-sale and business management software |
+| **Profiler.Work** | Productivity and workflow software |
+| **Artx Communication** | Communication and social platform infrastructure |
+| **Prosperofy** | Financial technology and service-oriented software experimentation |
 
-</p>
+Projects evolve continuously, and many repositories are experimental, private, or under active development.
 
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />
+## Technology
 
-</p>
+### Languages
 
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />&nbsp;&nbsp;
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg" alt="Laravel" width="40" />
+**Python · Rust · Go · Java · JavaScript · TypeScript · C · C++ · PHP · Swift**
 
-</p>
+### Application Development
 
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
+**FastAPI · Django · Laravel · Node.js · Express · Spring Boot · Next.js · Tailwind CSS**
 
-</p>
+### Data & Infrastructure
 
-<h3 align="center">DevOps & Cloud</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="40" />
+**PostgreSQL · MySQL · MongoDB · Redis · SQLite · Docker · Kubernetes · AWS · Google Cloud · Microsoft Azure**
 
-</p>
+### Engineering Tools
 
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
+**Git · Linux · VS Code · Figma · Postman · Vite · Webpack**
 
-</p>
+## Engineering Focus
 
-<p align="center">
-  <a href="https://github.com/Artixcore">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Artixcore&langs_count=8&layout=compact&theme=dark&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
+I am particularly interested in combining:
 
-![Top language](https://stats.pphat.top/languages?username=Artixcore)
-<br/>
+```
+Software Engineering
+        +
+Artificial Intelligence
+        +
+Systems Architecture
+        +
+Security
+        +
+Automation
+        =
+Useful Technology
+```
 
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/ismamtabrizofficials/">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://x.com/artixcore">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Twitter.svg" alt="Twitter" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@artixcore">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Youtube.svg" alt="YouTube" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:ismam.ceo@artixcore.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://artixcore.com/founder">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
-  </a>
-</p>
+The goal is not simply to build software, but to understand the underlying systems and continuously improve how they are designed, deployed, secured, and operated.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
-  <img alt="Breakout Game" src="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
-</picture>
+## Artixcore
 
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+Artixcore is being developed as a broader technology company spanning:
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Bottom Line" width="100%" />
-</div>
+- Software products
+- AI and automation
+- Developer infrastructure
+- Cybersecurity
+- Web and mobile applications
+- Blockchain and Web3
+- Research and experimental computing
+
+Website: **https://artixcore.com**
+
+## Connect
+
+- **LinkedIn:** https://www.linkedin.com/in/ismamtabrizofficials/
+- **X:** https://x.com/artixcore
+- **YouTube:** https://www.youtube.com/@artixcore
+- **Website:** https://artixcore.com/founder
+- **Email:** ismam.ceo@artixcore.com
+
+---
+
+> **Learn. Build. Research. Ship.**
