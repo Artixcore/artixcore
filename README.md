@@ -1,8 +1,8 @@
-# Artixcore
+# Artixcore Software and Technologies Ltd.
 
 **Software engineering, AI, systems, and applied research.**
 
-Artixcore is the engineering workspace of **Ismam Tabriz**, focused on building production software, intelligent systems, developer infrastructure, and experimental technology.
+Artixcore Software and Technologies Ltd. is the engineering workspace of **Ismam Tabriz**, focused on building production software, intelligent systems, developer infrastructure, and experimental technology.
 
 ## About
 
@@ -75,9 +75,9 @@ Useful Technology
 
 The goal is not simply to build software, but to understand the underlying systems and continuously improve how they are designed, deployed, secured, and operated.
 
-## Artixcore
+## Artixcore Software and Technologies Ltd.
 
-Artixcore is being developed as a broader technology company spanning:
+Artixcore Software and Technologies Ltd. is being developed as a broader technology company spanning:
 
 - Software products
 - AI and automation
